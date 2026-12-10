@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useState } from 'react';
-import { supabase } from '@/lib/supabase';
+import { supabase } from '/lib/supabase';
 import { Building2, Plus, Globe, Trash2, Search } from 'lucide-react';
 
 export default function CompaniesPage() {
