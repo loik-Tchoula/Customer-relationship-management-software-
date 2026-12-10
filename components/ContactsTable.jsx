@@ -1,7 +1,7 @@
 'use client';
 import { useState } from 'react';
 import { Search, Plus, Trash2 } from 'lucide-react';
-import { supabase } from '@/lib/supabase';
+import { supabase } from '/lib/supabase';
 
 const statusColors = {
   Lead: 'bg-slate-100 text-slate-700',
