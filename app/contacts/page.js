@@ -1,7 +1,7 @@
 'use client';
 import { useEffect, useState } from 'react';
 import { supabase } from '/lib/supabase';
-import ContactsTable from '@/components/ContactsTable';
+import ContactsTable from '/components/ContactsTable';
 
 export default function ContactsPage() {
   const [contacts, setContacts] = useState([]);
